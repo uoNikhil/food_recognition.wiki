@@ -4,7 +4,7 @@ This wiki is the main source of documentation for the users and developers of Pe
 
 ## Table of Contents
 
-*[Project Description](https://github.com/uoNikhil/food_recognition/wiki#project-description)
+[Project Description](https://github.com/uoNikhil/food_recognition/wiki#project-description)
 
 
 
