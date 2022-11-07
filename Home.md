@@ -16,6 +16,15 @@ Nowadays people across the globe are more concerned to stay fit and healthy. Mob
 
 According to recent studies, obese persons are more susceptible to developing major health illnesses. The key contributing factors to obesity are that inappropriate individual energy intake and disproportionate consumption of food. Dieticians and doctors suggest that patients should monitor their food intake to control obesity-related problems. In order to analyse the daily food intake and the amount of energy consumed the patients/people need to keep track of all the food they consume. One of the major reasons for the failure of the diet plans is the incorrect assessment of the food intake and lack of consistency on regular basis. Hence, we propose an application that is based on the VBM system and used to calculate the number of calories and the nutritional values in food intake by uploading a picture of the food they are consuming.
 
+### WorkBreakDown Structure
+
+The workbreakdown structure of our project is as follows:
+
+![WorkBreakDownStructure1](https://github.com/uoNikhil/food_recognition/blob/main/WBS1.png)
+
+
+
+![WorkBreakDownStructure2](https://github.com/uoNikhil/food_recognition/blob/main/WBS2.png)
 
 
 
