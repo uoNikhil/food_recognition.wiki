@@ -45,5 +45,17 @@ The workbreakdown structure of our project is as follows:
 * Jira would be used for Bug tracking and project tracking and management platform.
 
 
+### Infrastructure
+
+* AWS Deep Learning AMIs for developing scalable, secure deep learning models.
+
+* Amazon Redshift ML as a cloud data warehouse.
+
+* Kaggle Food Images (Food-101) dataset would be used for training the ML model.
+
+* Windows and Linux-based Dev workstation with sufficient resources to run GPU-intensive ML Algorithms.
+
+
+
 
 
