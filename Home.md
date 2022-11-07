@@ -1,4 +1,4 @@
-**# Group 16 - Personal Food Log App**
+# Group 16 - Personal Food Log App
 
 This wiki is the main source of documentation for the users and developers of Personal Food Log App.
 
