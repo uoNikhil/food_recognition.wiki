@@ -6,7 +6,9 @@ This wiki is the main source of documentation for the users and developers of Pe
 
 [Project Description](https://github.com/uoNikhil/food_recognition/wiki#project-description)
 
+[WorkBreakDown Structure](https://github.com/uoNikhil/food_recognition/wiki#workbreakdown-structure)
 
+[Methods, Tools and Techniques](https://github.com/uoNikhil/food_recognition/wiki#methods-tools-and-techniques)
 
 
 ## Project Description
