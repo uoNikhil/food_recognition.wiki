@@ -8,6 +8,7 @@ This wiki is the main source of documentation for the users and developers of Pe
 
 
 
+
 ## Project Description
 
 ### Project Summary
@@ -25,6 +26,22 @@ The workbreakdown structure of our project is as follows:
 
 
 ![WorkBreakDownStructure2](https://github.com/uoNikhil/food_recognition/blob/main/WBS2.png)
+
+
+### Methods, Tools and Techniques
+
+* Amazon ML Services will be used for ML model deployment
+
+* Amazon Cloud services will be used as a primary database
+ 
+* Python, TensorFlow, and other ML libraries would be used for developing Deep Convoluted Neural Network model
+
+* Flutter would be used for creating the actual Android/IOS App
+
+* GitHub would be used as the primary Version control and Configuration management
+
+* Jira would be used for Bug tracking and project tracking and management platform.
+
 
 
 
